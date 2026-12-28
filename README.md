@@ -5,7 +5,7 @@ and blocks configured commands during combat.
 
 ## Requirements
 
-- Spigot 26.3 or a compatible Paper 26.3 server
+- Spigot 26.4 or a compatible Paper 26.4 server
 - Java 25
 - Maven 3.9+ to build
 
